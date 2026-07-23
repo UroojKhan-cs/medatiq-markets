@@ -5,7 +5,7 @@ import Home from "./pages/Home";
 
 function App() {
   return (
-    <div className="bg-white">
+    <div className="bg-white overflow-hidden">
 
       <Home />
     </div>

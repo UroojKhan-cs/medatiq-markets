@@ -5,58 +5,12 @@ import HeroStats from "../ui/HeroStats";
 
 function Hero() {
   return (
-    <section
-      className="
-        relative
+    <section className="relative max-w-[1750px] mx-auto px-5 md:px-10 lg:px-[64px] py-[50px]">
 
-        max-w-[1750px]
-        mx-auto
-
-        px-5
-        md:px-10
-        lg:px-[64px]
-
-        py-[50px]
-      "
-    >
-      <div
-        className="
-          max-w-[1312px]
-          mx-auto
-
-          flex
-          flex-col
-
-          items-center
-          text-center
-
-          gap-[31px]
-        "
-      >
+      <div className="max-w-[1312px] mx-auto flex flex-col items-center text-center gap-[31px]">
         {/* Heading */}
 
-        <h1
-          className="
-            metropolis
-
-            font-medium
-
-            text-[42px]
-            md:text-[58px]
-            lg:text-[78px]
-
-            leading-[52px]
-            md:leading-[70px]
-            lg:leading-[96px]
-
-            bg-gradient-to-r
-            from-[#000000]
-            to-[#FFA630]
-
-            bg-clip-text
-            text-transparent
-          "
-        >
+        <h1 className="metropolis font-medium text-[42px] md:text-[58px] lg:text-[78px] leading-[52px] md:leading-[70px] lg:leading-[96px] bg-gradient-to-r from-[#000000] to-[#FFA630] bg-clip-text text-transparent">
           Trade with Confidence
           <br />
           Built on Transparency.
@@ -128,7 +82,7 @@ function Hero() {
       transition-all
       duration-300
 
-      hover:bg-[#14A54A]
+    
     "
   >
     <span
@@ -145,13 +99,8 @@ function Hero() {
 
     <ArrowUpRight
       size={16}
-      className="
-        text-white
-        transition-transform
-        duration-300
-        group-hover:rotate-45
-      "
-    />
+      className="text-white transition-transform duration-300 group-hover:rotate-45
+      "/>
   </button>
 
   <HeroStats />

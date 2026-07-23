@@ -21,7 +21,7 @@ function Navbar() {
         <>
             <nav className="w-full border-b border-[#D1D1D1]">
                 
-                <div className="max-w-[1750px] mx-auto h-[98px] flex items-center justify-between py-[6px] px-5 md:px-10 lg:px-[90px] bg-white">
+                <div className="relative z-20 max-w-[1750px] mx-auto h-[98px] flex items-center justify-between py-[6px] px-5 md:px-10 lg:px-[90px] bg-white">
 
                     {/* Logo */}
                     <img 

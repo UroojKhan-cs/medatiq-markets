@@ -1,22 +1,31 @@
-// src/components/common/Blob.jsx
-
 function Blob({
   top,
   left,
   right,
   color,
-  opacity = "30",
-}) 
-{
+  opacity = "40",
+  size = "650px",
+}) {
   return (
     <div
-      className="absolute rounded-full w-[300px] h-[300px] lg:w-[420px] lg:h-[420px] blur-[200px] pointer-events-none"
+      className="absolute rounded-full pointer-events-none"
       style={{
         top,
         left,
         right,
-        backgroundColor: color,
+        width: size,
+        height: size,
+        borderRadius: "50%",
         opacity: Number(opacity) / 100,
+        background: `radial-gradient(
+          circle,
+          ${color} 0%,
+          ${color}AA 35%,
+          ${color}55 65%,
+          transparent 100%
+        )`,
+        filter: "blur(140px)",
+        transform: "translateZ(0)",
       }}
     />
   );
