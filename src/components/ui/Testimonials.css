@@ -1,0 +1,94 @@
+/* =====================================
+   TESTIMONIALS SLIDER
+====================================== */
+
+.testimonialSwiper {
+  overflow: hidden;
+}
+
+.testimonialSwiper .swiper-wrapper {
+  align-items: stretch;
+}
+
+.testimonialSlide {
+  width: 414px !important;
+  flex-shrink: 0;
+  transition: all 0.55s ease;
+}
+
+.testimonialSwiper{
+    overflow:visible;
+}
+
+.testimonialSwiper .swiper-wrapper{
+    align-items:stretch;
+}
+
+.testimonialSlide{
+    width:414px !important;
+}
+
+/* Buttons */
+
+.testimonialPrev,
+.testimonialNext {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 58px;
+  height: 58px;
+  border-radius: 9999px;
+  background: rgba(255,255,255,.65);
+  backdrop-filter: blur(14px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+  transition: .35s;
+  box-shadow: 0 20px 45px rgba(0,0,0,.15);
+  cursor: pointer;
+}
+
+.testimonialPrev { left: 10px; }
+.testimonialNext { right: 10px; }
+
+/* .testimonialPrev{
+
+  left:25px;
+}
+
+.testimonialNext{
+
+  right:25px;
+} */
+
+.testimonialPrev:hover,
+.testimonialNext:hover{
+
+  background:white;
+
+  transform:translateY(-50%) scale(1.05);
+}
+
+/* Tablet */
+
+@media(max-width:1023px){
+
+.testimonialSlide{
+
+width:340px !important;
+
+}
+
+}
+
+/* Mobile */
+
+@media (max-width:640px){
+
+.testimonialSlide{
+    width:100% !important;
+    max-width:320px;
+}
+
+}

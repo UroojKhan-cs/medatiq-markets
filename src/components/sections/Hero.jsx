@@ -47,64 +47,23 @@ function Hero() {
 
         {/* Stats + Button */}
 
-        <div
-  className="
-    flex
-
-    flex-col-reverse
-    lg:flex-row
-
-    items-center
-
-    gap-[17px]
-    lg:gap-[31px]
-  "
->
-  {/* Button */}
-
-  <button
-    className="
-      group
-
-      h-[40px]
-      lg:h-[48px]
-
-      px-[24px]
-
-      rounded-full
-
-      bg-[#001D30]
-
-      flex
-      items-center
-      gap-[8px]
-
-      transition-all
-      duration-300
-
-    
-    "
-  >
-    <span
-      className="
-        metropolis
-        text-white
-        font-semibold
-        text-[14px]
-        lg:text-[16px]
-      "
-    >
-      Start Now
-    </span>
-
-    <ArrowUpRight
-      size={16}
-      className="text-white transition-transform duration-300 group-hover:rotate-45
-      "/>
-  </button>
-
-  <HeroStats />
-</div>
+        <div className="flex flex-col-reverse lg:flex-row items-center gap-[17px] lg:gap-[31px]">
+          
+          {/* Button */}
+          <button className="group h-[40px] lg:h-[48px] px-[24px] rounded-full bg-[#001D30] flex items-center gap-[8px] transition-all duration-300">
+            
+            <span className="metropolis text-white font-semibold text-[14px] lg:text-[16px]">
+              Start Now
+            </span>
+            
+            <ArrowUpRight
+              size={16}
+              className="text-white transition-transform duration-300 group-hover:rotate-45
+            "/>
+          </button>
+          
+          <HeroStats />
+        </div>
       </div>
     </section>
   );

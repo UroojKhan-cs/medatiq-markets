@@ -7,12 +7,12 @@ import downloadData from "../../data/downloadData";
 
 function DownloadPlatforms() {
   return (
-    <section className="w-full py-[50px] px-5 md:px-10 lg:px-[64px]">
+    <section className="w-full py-[110px] px-5 md:px-10 lg:px-[64px]">
       <div className="max-w-[1312px] mx-auto flex flex-col lg:flex-row justify-between items-center lg:items-start gap-16">
 
         {/* Left */}
 
-        <div className="w-full max-w-[604px] flex flex-col gap-8">
+        <div className="w-full pt-[30px] max-w-[604px] flex flex-col gap-8">
 
           <div className="flex flex-col gap-2">
 
